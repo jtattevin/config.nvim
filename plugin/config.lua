@@ -10,3 +10,4 @@ vim.pack.add({
 
 
 vim.wo.number=true
+vim.lsp.enable('phpactor')
