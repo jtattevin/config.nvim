@@ -1,9 +1,9 @@
 
-require("file-tree")
-require("lsp")
-require("theme")
-require("autocompletion")
-require("todo")
-require("usage-help")
-
+require("jtattevin.file-tree")
+require("jtattevin.lsp")
+require("jtattevin.theme")
+require("jtattevin.autocompletion")
+require("jtattevin.todo")
+require("jtattevin.usage-help")
+require("jtattevin.telescope")
 
