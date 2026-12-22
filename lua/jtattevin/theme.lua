@@ -45,3 +45,7 @@ vim.pack.add({
 
 vim.pack.add({"https://github.com/nmac427/guess-indent.nvim"})
 require('guess-indent').setup()
+
+
+vim.pack.add({"https://github.com/nvim-lualine/lualine.nvim"})
+require("lualine").setup()
