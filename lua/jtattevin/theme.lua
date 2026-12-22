@@ -42,10 +42,10 @@ vim.pack.add({
 	"https://github.com/romgrk/barbar.nvim"
 })
 
-
+-- Guess indentation
 vim.pack.add({"https://github.com/nmac427/guess-indent.nvim"})
 require('guess-indent').setup()
 
-
+-- Lualine for status bar
 vim.pack.add({"https://github.com/nvim-lualine/lualine.nvim"})
 require("lualine").setup()
